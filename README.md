@@ -1,5 +1,7 @@
 # Nocturne
 
+**English | [فارسی](README.fa.md)**
+
 **An intelligent, local-first music player powered by deep learning.**
 
 Nocturne combines a modern desktop listening experience with a
@@ -148,6 +150,95 @@ Nocturne is under active development.
 
 The current publicly documented setup runs from source.
 Standalone Windows distribution is being improved.
+
+
+## How to Use Nocturne
+
+### 1. Launch the application
+
+After installing the requirements and placing the pretrained
+model files in the correct folders, run:
+
+```powershell
+.\run_nocturne.ps1
+```
+
+Keep the development terminal open while using the application.
+
+### 2. Add your music library
+
+- Open the Library page.
+- Select your music folder.
+- Nocturne will scan supported audio files.
+- Select a song to start playback.
+
+### 3. Analyze music using AI
+
+- Open the AI Engine page.
+- Make sure the pretrained model is available.
+- Start music analysis.
+- Wait for genre classification and embedding extraction.
+
+Analysis speed depends on your CPU and library size.
+Previously analyzed tracks are stored in the local database.
+
+### 4. Discover similar music
+
+Open Discover while playing a song to see AI-powered
+recommendations based on deep audio features and genre similarity.
+
+For better recommendations, analyze your music library first.
+
+### 5. Playback modes
+
+| Mode | Description |
+|---|---|
+| AI Mode | Selects songs based on musical similarity |
+| Shuffle Mode | Selects songs randomly |
+| Shuffle Off | Plays music in normal order |
+
+### 6. Customize Nocturne
+
+Open Settings to change the language, switch between light and
+dark themes, or manage the AI model.
+
+The Equalizer page allows adjustment of bass, mid and treble.
+
+## Build a Local Windows Executable
+
+After completing the development setup, run:
+
+```powershell
+npm run tauri build -- --no-bundle
+```
+
+The executable will be located at:
+
+```text
+src-tauri/target/release/nocturne.exe
+```
+
+Launch it using:
+
+```powershell
+Start-Process ".\src-tauri\target\release\nocturne.exe"
+```
+
+This executable currently depends on the local project and
+its Python environment. It is not yet a standalone portable build.
+
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| Model not found | Verify the checkpoint and label file locations |
+| Failed to fetch | Check the local Python backend and backend log |
+| No audio | Verify that 64-bit VLC is installed |
+| Slow AI analysis | CPU inference may take time for large libraries |
+| Cargo not recognized | Verify Rust installation and PATH |
+| PowerShell script blocked | Review the script and Windows execution policy |
+
+Backend diagnostics are available in nocturne-backend.log.
 
 ## Contributing
 
