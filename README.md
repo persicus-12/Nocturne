@@ -10,6 +10,31 @@ and AI-powered music recommendations.
 
 Powered by [persicus-12](https://github.com/persicus-12).
 
+## Screenshots
+
+<!-- NOCTURNE-SCREENSHOTS -->
+
+<p align="center">
+  <img src="docs/screenshots/2.png" width="100%" alt="Nocturne desktop application">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/3.png" width="48%" alt="Nocturne interface">
+  <img src="docs/screenshots/4.png" width="48%" alt="Nocturne interface">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/5.png" width="48%" alt="Nocturne interface">
+  <img src="docs/screenshots/6.png" width="48%" alt="Nocturne interface">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/7.png" width="48%" alt="Nocturne interface">
+  <img src="docs/screenshots/8.png" width="48%" alt="Nocturne interface">
+</p>
+
+<!-- END-NOCTURNE-SCREENSHOTS -->
+
 ## Features
 
 - AI-powered music genre classification
