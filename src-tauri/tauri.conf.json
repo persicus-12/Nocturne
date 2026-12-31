@@ -1,0 +1,43 @@
+{
+    "$schema":  "https://schema.tauri.app/config/2",
+    "productName":  "Nocturne",
+    "version":  "1.0.0",
+    "identifier":  "studio.nocturne.music",
+    "build":  {
+                  "beforeDevCommand":  "npm run dev",
+                  "devUrl":  "http://127.0.0.1:1420",
+                  "beforeBuildCommand":  "npm run build",
+                  "frontendDist":  "../dist"
+              },
+    "app":  {
+                "windows":  [
+                                {
+                                    "title":  "Nocturne - Listening, considered.",
+                                    "width":  1440,
+                                    "height":  940,
+                                    "minWidth":  1024,
+                                    "minHeight":  680,
+                                    "center":  true,
+                                    "resizable":  true,
+                                    "decorations":  true,
+                                    "backgroundColor":  "#f2f0eb"
+                                }
+                            ],
+                "security":  {
+                                 "csp":  "default-src \u0027self\u0027 ipc: http://ipc.localhost; connect-src ipc: http://ipc.localhost http://127.0.0.1:8765 ws://127.0.0.1:1420; img-src \u0027self\u0027 asset: http://asset.localhost http://127.0.0.1:8765 data: blob:; style-src \u0027self\u0027 \u0027unsafe-inline\u0027; script-src \u0027self\u0027"
+                             }
+            },
+    "bundle":  {
+                   "active":  true,
+                   "targets":  [
+                                   "nsis",
+                                   "msi"
+                               ],
+                   "category":  "Music",
+                   "shortDescription":  "An intelligent music library and listening studio",
+                   "longDescription":  "A premium desktop music experience powered by local AI genre classification and similarity recommendations.",
+                   "icon":  [
+                                "icons/nocturne_icon1.ico"
+                            ]
+               }
+}

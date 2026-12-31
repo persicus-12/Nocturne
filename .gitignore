@@ -1,0 +1,76 @@
+﻿# Node.js
+node_modules/
+dist/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Python environments
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Personal databases
+app_data.db
+app_data.db-shm
+app_data.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Large AI model weights
+*.pth
+*.pt
+*.onnx
+
+# Python build artifacts
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Local release packages and backups
+release-assets/
+*.zip
+*.rar
+*.bak
+
+# Training materials
+training/
+datasets/
+checkpoints/
+runs/
+wandb/
+*.ipynb
+
+# Generated Windows binaries
+*.exe
+*.msi
+
+# Personal configuration
+*.db
+*.db-shm
+*.db-wal
+
+
+# Source code backups
+*.backup
+*.backup-*
+*.bak
+

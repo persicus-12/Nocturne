@@ -1,0 +1,102 @@
+{
+    "app.title": "پخش‌کننده موسیقی هوشمند",
+    "menu.file": "فایل‌ها",
+    "menu.open_folder": "انتخاب فولدر…",
+    "menu.exit": "❌خروج",
+    "menu.view": "تنظیمات" ,
+    "menu.language": "زبان",
+    "lang.fa": "فارسی",
+    "lang.en": "English",
+    "btn.play": "پخش",
+    "btn.pause": "توقف/ادامه",
+    "label.volume": "  🔊",
+    "label.tracks": "لیست آهنگ‌ها (با ژانر)",
+    "label.suggestions": "پیشنهادهای مشابه",
+    "msg.index.done.title": "پردازش کامل شد",
+    "msg.index.done.body": "فولدر تحلیل و ایندکس شد.",
+
+    
+    "btn.analyze": "💡 تحلیل با هوش مصنوعی",
+    "msg.ai.done.title": "تحلیل AI کامل شد",
+    "msg.ai.done.body": "تعداد به‌روزرسانی:",
+    "progress.analyzing": "در حال تحلیل آهنگ‌ها...",
+    "progress.cancel": "لغو",
+    "progress.items": "{done} از {total}",
+    "menu.library": "کتابخانه",
+    "action.clear_library": "پاک‌سازی کتابخانه",
+    "action.open_folder_replace": "انتخاب فولدر (جایگزینی)",
+    "msg.clear.confirm.title": "تأیید پاک‌سازی",
+    "msg.clear.confirm.body": "همه‌ی آهنگ‌های کتابخانه حذف شوند؟ (فایل‌ها روی دیسک حذف نمی‌شوند)",
+    "msg.clear.done": "کتابخانه پاک شد.",
+    "label.now_playing": ": در حال پخش",
+    "label.time": "زمان",
+    
+
+    "label.playlist": "پلی‌لیست",
+    "playlist.all": "همهٔ آهنگ‌ها",
+    "btn.playlist.new": "پلی‌لیست جدید",
+    "btn.playlist.add": "افزودن به پلی‌لیست",
+    "dialog.playlist.new.title": "ساخت پلی‌لیست جدید",
+    "dialog.playlist.new.label": "نام پلی‌لیست را وارد کنید:",
+    "msg.playlist.no_selection": "لطفاً ابتدا یک پلی‌لیست انتخاب یا ایجاد کنید.",
+    "msg.track.no_selection": "لطفاً یک آهنگ را از لیست انتخاب کنید.",
+    "btn.playlist.delete": "حذف پلی‌لیست",
+    "msg.playlist.delete.confirm.title": "حذف پلی‌لیست",
+    "msg.playlist.delete.confirm.body": "آیا از حذف این پلی‌لیست مطمئن هستید؟ آهنگ‌ها حذف نمی‌شوند، فقط ارتباط آن‌ها با پلی‌لیست پاک می‌شود.",
+    "msg.playlist.deleted": "پلی‌لیست حذف شد.",
+    "btn.playlist.add_suggestions": "افزودن پیشنهادها به پلی‌لیست",
+
+    "nav.home": "خانه 🏠︎" ,
+    "nav.library": "کتابخانه 📚" ,
+    "nav.playlists": "پلی‌لیست‌ها 📃",
+    "nav.analyze": "تحلیل AI✨",
+    "nav.open_folder": "افزودن فولدر ✚",
+
+
+    "action.organize_by_genre": "پوشه‌بندی بر اساس ژانر",
+    "organize.confirm.title": "پوشه‌بندی بر اساس ژانر",
+    "organize.confirm.body": "تعداد {count} آهنگ با ژانر معتبر پیدا شد.\nلطفاً فولدر مقصد را انتخاب کنید.\nسپس انتخاب کنید که فایل‌ها جابجا شوند یا فقط کپی شوند.",
+    "organize.ask.move_or_copy": "جابجا شود (Move) یا فقط کپی شود (Copy)؟\nYes = Move\nNo = Copy\nCancel = لغو",
+    "organize.result.title": "پایان پوشه‌بندی",
+    "organize.result.body": "جابجا: {moved}\nکپی: {copied}\nخطا: {failed}",
+    "organize.no_tracks": "هیچ آهنگ دارای ژانر برای پوشه‌بندی پیدا نشد.",
+    "organize.no_folder": "هیچ فولدری انتخاب نشد.",
+    "organize.progress": "در حال پوشه‌بندی فایل‌ها بر اساس ژانر...",
+
+    "action.playlist.export": "خروجی گرفتن پلی‌لیست...",
+    "msg.playlist.export.title": "خروجی پلی‌لیست",
+    "msg.playlist.export.none": "هیچ آهنگی برای خروجی گرفتن پیدا نشد.",
+    "msg.playlist.export.success": "فایل پلی‌لیست با موفقیت ذخیره شد:\n{path}",
+    "msg.playlist.export.error": "خطا در ذخیره‌سازی پلی‌لیست:\n{error}",
+
+
+    "label.folders": "پوشه‌ها",
+    "folder.all": "همهٔ پوشه‌ها",
+
+    "btn.next": "بعد",
+    "btn.previous": "قبل",
+    "label.queue": "صف پخش",
+    "btn.add_to_queue": "افزودن به صف",
+
+    "nav.eq": "اکولایزر ♪",
+    "eq.title": "اکولایزر",
+    "eq.bass": "بیس",
+    "eq.mid": "میان‌صدا",
+    "eq.treble": "تریبل",
+    "eq.reset": "ریست به حالت عادی",
+
+
+    "home.title": "خانه",
+    "home.last_played": "آخرین آهنگ پخش‌شده: {title}",
+    "home.last_played.none": "آخرین آهنگ پخش‌شده: —",
+    "home.quick_playlists": "پلی‌لیست‌ها",
+    "home.open_playlist": "باز کردن",
+
+    "eq.save": "ذخیره تنظیمات",
+    "eq.saved": "تنظیمات اکولایزر ذخیره شد."
+    
+    
+    
+  }
+  
+  

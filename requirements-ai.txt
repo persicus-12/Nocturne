@@ -1,0 +1,2 @@
+﻿# CPU-only PyTorch runtime for Nocturne
+# Model inference uses the trained EfficientNet-B3 checkpoint.

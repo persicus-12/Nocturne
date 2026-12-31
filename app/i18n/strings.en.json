@@ -1,0 +1,100 @@
+{
+    "app.title": "AI Music Player",
+    "menu.file": "files",
+    "menu.open_folder": "Open Folder…",
+    "menu.exit": "Exit❌",
+    "menu.view": "settings",
+    "menu.language": "Language",
+    "lang.fa": "فارسی",
+    "lang.en": "English",
+    "btn.play": "play",
+    "btn.pause": "pause/play",
+    "label.volume": "  🔊 ",
+    "label.tracks": "Tracks (with genre)",
+    "label.suggestions": "Similar Suggestions",
+    "msg.index.done.title": "Processing Finished",
+    "msg.index.done.body": "Folder analyzed and indexed.",
+    
+    "btn.analyze": "Analyze with AI 💡",
+    "msg.ai.done.title": "AI Analysis Finished",
+    "msg.ai.done.body": "Updated:",
+    "progress.analyzing": "Analyzing tracks...",
+    "progress.cancel": "Cancel",
+    "progress.items": "{done} of {total}",
+    "menu.library": "Library",
+    "action.clear_library": "Clear Library",
+    "action.open_folder_replace": "Open Folder (Replace)",
+    "msg.clear.confirm.title": "Confirm Clear",
+    "msg.clear.confirm.body": "Remove all tracks from the library? (Audio files on disk will NOT be deleted)",
+    "msg.clear.done": "Library cleared.",
+    "label.now_playing": "Now playing :",
+    "label.time": "Time",
+
+
+    "label.playlist": "Playlist",
+    "playlist.all": "All tracks",
+    "btn.playlist.new": "New playlist",
+    "btn.playlist.add": "Add to playlist",
+    "dialog.playlist.new.title": "Create new playlist",
+    "dialog.playlist.new.label": "Enter playlist name:",
+    "msg.playlist.no_selection": "Please select or create a playlist first.",
+    "msg.track.no_selection": "Please select a track from the list.",
+
+    "btn.playlist.delete": "Delete playlist",
+    "msg.playlist.delete.confirm.title": "Delete playlist",
+    "msg.playlist.delete.confirm.body": "Are you sure you want to delete this playlist? Tracks will not be deleted, only their association with this playlist.",
+    "msg.playlist.deleted": "Playlist deleted.",
+    "btn.playlist.add_suggestions": "Add suggestions to playlist",
+
+
+    "nav.home": "Home 🏠︎",
+    "nav.library": "Library 📚",
+    "nav.playlists": "Playlists 📃",
+    "nav.analyze": "AI Analyze✨",
+    "nav.open_folder": "Add folder ✚",
+    
+      "action.organize_by_genre": "Organize by genre",
+      "organize.confirm.title": "Organize by genre",
+      "organize.confirm.body": "{count} tracks with valid genres found.\nPlease select destination folder.\nThen choose whether to move or only copy files.",
+      "organize.ask.move_or_copy": "Move files or only copy?\nYes = Move\nNo = Copy\nCancel = Abort",
+      "organize.result.title": "Organize finished",
+      "organize.result.body": "Moved: {moved}\nCopied: {copied}\nFailed: {failed}",
+      "organize.no_tracks": "No tracks with genre found to organize.",
+      "organize.no_folder": "No destination folder selected.",
+      "organize.progress": "Organizing files by genre...",
+      "action.playlist.export": "Export playlist...",
+      "msg.playlist.export.title": "Export playlist",
+      "msg.playlist.export.none": "No tracks found to export.",
+      "msg.playlist.export.success": "Playlist file saved successfully:\n{path}",
+      "msg.playlist.export.error": "Error while saving playlist:\n{error}",    
+      
+      "label.folders": "Folders",
+      "folder.all": "All folders",
+
+      "btn.next": "next",
+      "btn.previous": "previous",
+      "label.queue": "Play queue",
+      "btn.add_to_queue": "Add to queue",
+
+      "nav.eq": "Equalizer ♪",
+      "eq.title": "Equalizer",
+      "eq.bass": "Bass",
+      "eq.mid": "Mid",
+      "eq.treble": "Treble",
+      "eq.reset": "Reset to flat",
+
+
+      "home.title": "Home",
+      "home.last_played": "Last played: {title}",
+      "home.last_played.none": "Last played: —",
+      "home.quick_playlists": "Playlists",
+      "home.open_playlist": "Open",
+
+      "eq.save": "Save EQ",
+      "eq.saved": "Equalizer settings have been saved."
+    
+
+    
+    
+  }
+  

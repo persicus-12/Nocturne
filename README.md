@@ -1,0 +1,175 @@
+# Nocturne
+
+**An intelligent, local-first music player powered by deep learning.**
+
+Nocturne combines a modern desktop listening experience with a
+custom-trained EfficientNet-B3 music genre classification model
+and AI-powered music recommendations.
+
+Powered by [persicus-12](https://github.com/persicus-12).
+
+## Features
+
+- AI-powered music genre classification
+- Intelligent similar-song recommendations
+- Deep audio feature extraction
+- Vibe-aware song selection
+- AI, random shuffle, and normal playback modes
+- Discover page with personalized recommendations
+- Local music library management
+- Playlist management
+- Real-time audio spectrum visualization
+- Audio equalizer
+- Light and dark themes
+- English and Persian language support
+- Local processing without cloud AI services
+
+## Artificial Intelligence
+
+At the heart of Nocturne is a trained EfficientNet-B3 neural
+network designed for music genre classification.
+
+### AI processing pipeline
+
+1. Audio files are loaded using Librosa.
+2. Audio segments are converted into Mel spectrograms.
+3. EfficientNet-B3 extracts deep musical features.
+4. The model predicts the music genre.
+5. Audio features are represented as 1536-dimensional embeddings.
+6. Embeddings are normalized and stored locally.
+7. K-nearest-neighbor search and cosine similarity identify
+   musically related tracks.
+8. Genre compatibility and similarity thresholds refine recommendations.
+
+The recommendation system prioritizes musical continuity
+and avoids unnecessarily abrupt changes in listening atmosphere.
+
+### Supported genres
+
+- Blues
+- Classical
+- Country
+- Jazz
+- Pop
+- Rock / Metal
+- Electro / Disco
+- Hip Hop
+
+### Model availability
+
+The pretrained model is distributed separately through
+GitHub Releases.
+
+Users do not need to train the model themselves.
+
+Download Nocturne-AI-Model.zip from:
+
+https://github.com/persicus-12/Nocturne/releases
+
+Extract the files into these locations:
+
+```text
+Nocturne/
+  models/
+    efficientnet_b3_full/
+      best_model_full.pth
+  data/
+    label_classes_full.npy
+    class_weights_full.pkl
+```
+
+The original training datasets and training pipeline are not
+included in this repository.
+
+### CPU inference
+
+The recommended runtime uses CPU-only PyTorch to reduce
+dependency sizes and avoid requiring CUDA or an NVIDIA GPU.
+
+Analysis speed depends on the user's processor.
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Desktop framework | Tauri 2 |
+| Frontend | React, TypeScript, Vite |
+| Backend | Python, FastAPI |
+| Deep learning | PyTorch, Torchvision |
+| Neural network | EfficientNet-B3 |
+| Audio processing | Librosa |
+| Recommendations | Scikit-learn, KNN, cosine similarity |
+| Audio playback | VLC |
+| Database | SQLite, SQLAlchemy |
+
+## Development Setup
+
+### Requirements
+
+- Windows 10 or Windows 11
+- Python 3.12
+- Node.js 20 or newer
+- Rust stable with the MSVC toolchain
+- Microsoft C++ Build Tools
+- Microsoft Edge WebView2 Runtime
+- VLC Media Player (64-bit)
+
+Clone the repository:
+
+```powershell
+git clone https://github.com/persicus-12/Nocturne.git
+cd Nocturne
+```
+
+Create the Python environment:
+
+```powershell
+py -3.12 -m venv .venv-tauri
+
+.\.venv-tauri\Scripts\python.exe -m pip install -r requirements-backend.txt
+
+.\.venv-tauri\Scripts\python.exe -m pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cpu
+
+npm ci
+```
+
+Download and place the pretrained model in the required
+folder before running AI analysis.
+
+Start Nocturne:
+
+```powershell
+.\run_nocturne.ps1
+```
+
+## Project Status
+
+Nocturne is under active development.
+
+The current publicly documented setup runs from source.
+Standalone Windows distribution is being improved.
+
+## Contributing
+
+Contributions, bug reports, feature requests, performance
+improvements, and recommendation-system improvements
+are welcome.
+
+Feel free to open an issue or submit a pull request.
+
+## Privacy
+
+Music analysis and recommendations are performed locally.
+Your personal music library and application database
+are not included in the repository.
+
+## License
+
+The application source code is licensed under the MIT License.
+See LICENSE for details.
+
+## Author
+
+**Powered by persicus-12**
+
+https://github.com/persicus-12
